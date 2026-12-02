@@ -48,6 +48,16 @@ one is what correctness looks like.
 
 ---
 
+## Power BI dashboard
+
+The result on one page, built from [`powerbi/prepare.py`](powerbi/prepare.py): false wins by how often
+you look (4.9% once at the end, 28.6% every day), the measured corrected threshold beside Pocock's, and
+a Python re-run of the daily-look design (20,000 A/A tests, same defaults) showing when the false wins
+appear, most of them in the first days. Open [`powerbi/Verdict Dashboard.pbix`](powerbi/) in the free
+Power BI Desktop to explore it.
+
+![Verdict dashboard](powerbi/verdict-dashboard.png)
+
 ## How it works
 
 One pass records the **smallest p-value each experiment ever showed**. Everything
